@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="273" height="190" viewBox="0 0 273 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-40" y="-40" width="353" height="270"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(20px);clip-path:url(#bgblur_0_0_4_clip_path);height:100%;width:100%"></div></foreignObject><g id="Hover" data-figma-bg-blur-radius="40">
+<rect width="273" height="190" fill="black" fill-opacity="0.4"/>
+<path id="svg" d="M162 116.062C162.019 118.587 159.986 120.62 157.461 120.601C154.936 120.582 152.873 118.52 152.855 115.995L152.633 85.8809L118.83 119.684C117.057 121.457 114.162 121.436 112.363 119.637C110.564 117.838 110.543 114.943 112.316 113.17L146.119 79.3667L116.005 79.1452C113.48 79.1264 111.418 77.0642 111.399 74.539C111.38 72.0137 113.413 69.9816 115.938 70.0001L157.091 70.303L157.209 70.3055C159.68 70.3862 161.679 72.4235 161.697 74.9093L162 116.062Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_4_clip_path" transform="translate(40 40)"><rect width="273" height="190"/>
+</clipPath></defs>
+</svg>

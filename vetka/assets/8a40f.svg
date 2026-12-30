@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="438.995" height="438.995" viewBox="0 0 438.995 438.995" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle id="Ellipse 10" cx="219.497" cy="219.497" r="219.497" fill="url(#paint0_radial_0_318)"/>
+<defs>
+<radialGradient id="paint0_radial_0_318" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(219.497 219.497) rotate(90) scale(219.497)">
+<stop offset="0.52356" stop-color="white" stop-opacity="0"/>
+<stop offset="0.735716" stop-color="#CEFDB1" stop-opacity="0.1"/>
+<stop offset="0.854047" stop-color="#CEFDB1" stop-opacity="0.2"/>
+<stop offset="0.914269" stop-color="#CEFDB1" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#B0EDF0" stop-opacity="0.9"/>
+</radialGradient>
+</defs>
+</svg>

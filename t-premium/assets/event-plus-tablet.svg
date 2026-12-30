@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Toggle">
+<rect width="36" height="36" rx="18" fill="#330F00" fill-opacity="0.08"/>
+<g id="Vector">
+<path d="M11 17H25V19H11V17Z" fill="#330F00"/>
+<path d="M17 11H19V25H17V11Z" fill="#330F00"/>
+</g>
+</g>
+</svg>

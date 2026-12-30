@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Почувствуйте жизнь во всей ее многогранности на курорте Роза Хутор в партнерстве с T-Bank Premium – сервисом для премиальных клиентов.">
+  <title>T-Bank Premium — Так ощущается жизнь</title>
+  <meta property="og:title" content="T-Bank Premium — Так ощущается жизнь">
+  <meta property="og:description" content="Почувствуйте жизнь во всей ее многогранности на курорте Роза Хутор в партнерстве с T-Bank Premium – сервисом для премиальных клиентов.">
+  <link rel="icon" href="assets/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon-180x180.png" sizes="180x180">
+  <link rel="preload" as="image" href="assets/hero-sunset.webp" fetchpriority="high">
+  <link rel="preload" href="assets/TinkoffSans_Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="liquid-glass/engine.js">
+  <link rel="stylesheet" href="style.css?v=portfolio-premium">
+  <script src="site.js?v=map-dec18" defer></script>
+  <script type="module" src="hero-glass.js?v=map-filter"></script>
+</head>
+<body id="top">
+  <nav class="navigation" aria-label="Основное меню">
+    <a href="#top" class="brand"><img src="assets/c480e.svg" alt="T-Bank Premium"></a>
+    <div class="nav-links" id="primary-links">
+      <a href="#about">О событии</a><a href="#map">Карта</a><a href="#events">События</a>
+      <a href="#premium">О сервисе</a>
+    </div>
+    <button class="menu-toggle" type="button" aria-controls="primary-links" aria-expanded="false" aria-label="Меню"><span></span></button>
+    <a class="bank-symbol" href="#premium" aria-label="О сервисе"><img src="assets/41b61.svg" alt=""></a>
+  </nav>
+  <header class="hero">
+    <img class="hero-photo" src="assets/hero-sunset.webp" alt="" fetchpriority="high">
+    <div class="hero-content">
+      <a class="pill primary" href="#events">Смотреть события</a>
+      <h1>Так ощущается<br>жизнь</h1>
+      <p>Почувствуйте жизнь во всей ее многогранности <br class="phone-break">на курорте Роза Хутор <br class="hero-break">в&nbsp;партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span> – сервисом для премиальных клиентов.</p>
+      <div class="sunset" title="Расчетное время заката для Розы Хутор">
+        <div>
+          <p>До заката на курорте Роза Хутор</p>
+          <time id="sunset">—:—:—</time>
+        </div>
+        <picture class="sunset-icon">
+          <source media="(max-width: 599px)" srcset="assets/sunset-phone.svg">
+          <source media="(max-width: 1199px)" srcset="assets/sunset-tablet.svg">
+          <img src="assets/sunset-desktop.svg" alt="">
+        </picture>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="intro inset" id="about">
+      <h2>В горах все ощущается немного иначе.<br>
+        Здесь ярче впечатления, острее чувство <br class="intro-desktop">свободы и&nbsp;интереснее открытия,<br class="intro-compact">
+        которые <br class="intro-desktop">ждут за&nbsp;пределами привычных маршрутов.</h2>
+      <div class="about-photo">
+        <img src="assets/ski-sunset.webp"
+             srcset="assets/ski-sunset-small.webp 960w, assets/ski-sunset.webp 1800w"
+             sizes="(max-width: 1199px) 90vw, 41vw"
+             alt="Лыжники на горном склоне на закате" loading="lazy" decoding="async">
+      </div>
+      <p>Находите места на карте и открывайте для себя новые стороны горного отдыха.</p>
+    </section>
+    <section class="map-section">
+      <div class="map-frame" id="map">
+        <div class="map-heading inset">
+          <h2>Карта впечатлений</h2>
+          <div>
+            <p>На карте отмечены особенные места, которые <span class="bank-name">T-Bank Premium</span> подготовил для&nbsp;вас: инсталляции среди заснеженных пейзажей, уютные лаунджи <br class="phone-break">с&nbsp;панорамными видами и&nbsp;гастрономические коллаборации с&nbsp;авторскими меню.</p>
+            <p>Также собрали точки, где можно увидеть горы в&nbsp;лучах уходящего солнца и&nbsp;сохранить красоту момента&nbsp;в&nbsp;кадре.</p>
+          </div>
+          <div class="event-tabs map-tabs" role="group" aria-label="Режим карты">
+            <button type="button" aria-pressed="true" data-map-mode="all">Все точки</button>
+            <button type="button" aria-pressed="false" data-map-mode="mirrors">Селфи-зеркала</button>
+          </div>
+        </div>
+        <div class="map wide" aria-label="Интерактивная карта Розы Хутор">
+          <div class="map-view" tabindex="0" aria-label="Карта. Перемещайтесь стрелками или перетаскивайте мышью.">
+            <div class="terrain" aria-hidden="true">
+              <img alt="" data-src="assets/terrain/overview-12a9739924.svg" class="regional-fill" fetchpriority="low"
+                   style="--x:0;--y:0;--w:1840;--h:1420">
+              <img alt="" data-src="assets/terrain/overview-0e4493e473.svg" fetchpriority="low"
+                   style="--x:0;--y:0;--w:1840;--h:1420">
+              <img alt="" data-src="assets/terrain/overview-3c1623f240.svg" class="regional-fill" fetchpriority="low"
+                   style="--x:0;--y:0;--w:1840;--h:1420">
+              <img alt="" data-src="assets/terrain/overview-c4f0d55773.svg" fetchpriority="low"
+                   style="--x:0;--y:0;--w:1840;--h:1420">
+              <img alt="" class="terrain-preview" src="assets/terrain/overview-preview.webp"
+                   style="--x:0;--y:0;--w:1840;--h:1420">
+            </div>
+            <div class="terrain" aria-hidden="true" hidden>
+              <img alt="" data-src="assets/terrain/valley-303113ec1d.svg" class="regional-fill" loading="lazy"
+                   style="--x:0;--y:0;--w:3260;--h:2560">
+              <img alt="" data-src="assets/terrain/valley-52719732fc.svg" loading="lazy"
+                   style="--x:0;--y:0;--w:3260;--h:2560">
+              <img alt="" data-src="assets/terrain/valley-739ada2a94.svg" class="regional-fill" loading="lazy"
+                   style="--x:0;--y:0;--w:3260;--h:2560">
+              <img alt="" data-src="assets/terrain/valley-e34ceef1b3.svg" loading="lazy"
+                   style="--x:0;--y:0;--w:3260;--h:2560">
+              <img alt="" class="terrain-preview" data-preview="assets/terrain/valley-preview.webp" fetchpriority="low"
+                   style="--x:0;--y:0;--w:3260;--h:2560">
+            </div>
+            <div class="terrain" aria-hidden="true" hidden>
+              <img alt="" data-src="assets/terrain/resort-d3770e724b.svg" loading="lazy"
+                   style="--x:0;--y:0;--w:5210;--h:3920">
+              <img alt="" class="terrain-preview" data-preview="assets/terrain/resort-preview.webp" fetchpriority="low"
+                   style="--x:0;--y:0;--w:5210;--h:3920">
+            </div>
+            <div class="terrain" aria-hidden="true" hidden>
+              <img alt="" data-src="assets/terrain/plateau-f5189a53be.svg" loading="lazy"
+                   style="--x:0;--y:0;--w:11350;--h:8110">
+              <img alt="" class="terrain-preview" data-preview="assets/terrain/plateau-preview.webp" fetchpriority="low"
+                   style="--x:0;--y:0;--w:11350;--h:8110">
+            </div>
+            <div class="terrain" aria-hidden="true" hidden>
+              <img alt="" data-src="assets/terrain/garden-88672e1a95.svg" loading="lazy"
+                   style="--x:0;--y:0;--w:2500;--h:3090">
+              <img alt="" class="terrain-preview" data-preview="assets/terrain/garden-preview.webp" fetchpriority="low"
+                   style="--x:0;--y:0;--w:2500;--h:3090">
+            </div>
+            <div class="map-scene">
+              <button type="button" class="pin pin-left" data-pin="Греческий обзор"
+                      data-location="https://yandex.ru/maps/-/CXDSA8pC"
+                      data-overview="475 420" data-valley="710 701" data-resort="809 803"
+                      data-plateau="1003 1010">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Греческий обзор</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Скрытая смотровая"
+                      data-card-title="Скрытая смотровая&#10;за кругозором Ефремова"
+                      data-location="https://yandex.ru/maps/-/CXDSEOjq"
+                      data-overview="613 656" data-valley="984 1172" data-resort="1358 1744"
+                      data-plateau="2446 3488">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Скрытая смотровая</span>
+              </button>
+              <button type="button" class="pin" data-pin="Плотинная улица"
+                      data-location="https://yandex.ru/maps/-/CXDSARmi"
+                      data-overview="708 647" data-valley="1174 1153" data-resort="1738 1707"
+                      data-plateau="3447 3389">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Плотинная улица</span>
+              </button>
+              <button type="button" class="pin" data-pin="Смотровая «Роза Пик»"
+                      data-card-title="Смотровая «Роза Пик»"
+                      data-location="https://yandex.ru/maps/-/CXDSAC9x"
+                      data-overview="1310 1000" data-valley="2374 1859" data-resort="4138 3117"
+                      data-plateau="9762 7101">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Смотровая «Роза Пик»</span>
+              </button>
+              <button type="button" class="pin" data-pin="T-Bank Premium × Pinsky"
+                      data-overview="1002 545" data-valley="1761 952" data-resort="2912 1303"
+                      data-plateau="6537 2327" data-map-event="pinsky">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span><span class="bank-name">T-Bank Premium</span> × Pinsky</span>
+              </button>
+              <button type="button" class="pin" data-pin="Роза Плато"
+                      data-overview="1351 733" data-valley="2456 1326" data-group="plateau">
+                <b class="cluster">8</b>
+                <span>Роза Плато</span>
+              </button>
+              <button type="button" class="pin" data-pin="Сад Rosa Springs" hidden
+                      data-resort="4331 2059"
+                      data-plateau="10271 4314" data-group="garden">
+                <b class="cluster">4</b>
+                <span>Сад Rosa Springs</span>
+              </button>
+              <button type="button" class="pin" data-pin="Инсталляция «Горизонты»" hidden
+                      data-resort="4358 2141"
+                      data-plateau="10341 4530" data-garden="1792 2381" data-map-event="horizons">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Инсталляция «Горизонты»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Веранда ресторана «Вельвет»" hidden
+                      data-resort="4273 2130"
+                      data-plateau="10085 4501" data-garden="1114 2293" data-map-event="velvet">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Веранда ресторана «Вельвет»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Ресторан «Вельвет»" hidden
+                      data-sunset-only data-location="https://yandex.ru/maps/-/CXDSIIZE"
+                      data-resort="4273 2130" data-plateau="10085 4501" data-garden="1114 2293">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Ресторан «Вельвет»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Ресторан «Варежка»"
+                      data-card-title="Ресторан «Варежка»"
+                      data-location="https://yandex.ru/maps/-/CXDSED-L" hidden
+                      data-resort="4282 2043"
+                      data-plateau="10142 4274" data-garden="1196 1613">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Ресторан «Варежка»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Бар Boogel Woogel"
+                      data-card-title="Бар Boogel Woogel"
+                      data-location="https://yandex.ru/maps/-/CXDSIV~D" hidden
+                      data-resort="4268 1988"
+                      data-plateau="10106 4130" data-garden="1087 1179">
+                <span class="pin-symbol"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                <span>Бар Boogel Woogel</span>
+              </button>
+              <button type="button" class="pin" data-pin="Павильон «Т-Банк х Роза Квест»" hidden
+                      data-garden="1580 1757" data-map-event="quest">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Павильон «Т-Банк х Роза Квест»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Вкус приближающегося праздника" hidden
+                      data-garden="1551 1651" data-map-event="mandarins">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Вкус приближающегося праздника</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Инсталляция «Закатное солнце»" hidden
+                      data-garden="1551 1695" data-map-event="sun">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Инсталляция «Закатное солнце»</span>
+              </button>
+              <button type="button" class="pin pin-left" data-pin="Веранда ресторана «Груша»" hidden
+                      data-garden="1565 1816" data-map-event="grusha">
+                <span class="pin-symbol"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                <span>Веранда ресторана «Груша»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пересадка «АВ» Олимпия Заповедный лес"
+                      data-group
+                      data-overview="1358 753" data-valley="1453 646" data-resort="2543 937">
+                <b class="cluster">2</b>
+                <span>Пересадка «АВ» Олимпия Заповедный лес</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пересадка «ВС» · Подсадка 1600"
+                      data-group
+                      data-overview="1325 883">
+                <b class="cluster">3</b>
+                <span>Пересадка «ВС» · Подсадка 1600</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пик"
+                      data-group
+                      data-overview="1305 1003" data-valley="1347 1145" data-resort="2332 1934" data-plateau="3680 3304">
+                <b class="cluster">2</b>
+                <span>Пик</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="ВСКД «Вероника» · ВСКД «Тундра»"
+                      data-group
+                      data-overview="1331 1051">
+                <b class="cluster">2</b>
+                <span>ВСКД «Вероника» · ВСКД «Тундра»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="ВС «Пегас»"
+                      data-description="Начало трассы «Календула». Вид в сторону Абхазии"
+                      data-overview="1316 1143" data-valley="1369 1426" data-resort="2376 2496" data-plateau="3794 4783" data-garden="1363 13396">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>ВС «Пегас»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="ВСКД Крокус"
+                      data-description="Начало трассы «Примула». Вид в сторону Абхазии"
+                      data-overview="1422 1101" data-valley="1579 1341" data-resort="2797 2328" data-plateau="4903 4340" data-garden="4689 12067">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>ВСКД Крокус</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пересадка «ВС»"
+                      data-description="Конец трассы «Тритон». Вид на трассы и горный хребет"
+                      data-valley="1403 856" data-resort="2444 1356" data-plateau="3973 1782" data-garden="1899 4395">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Пересадка «ВС»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Подсадка 1600"
+                      data-group
+                      data-valley="1379 932" data-resort="2395 1509">
+                <b class="cluster">2</b>
+                <span>Подсадка 1600</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="ВСКД «Вероника»"
+                      data-description="Смотровая площадка. Вид на Гагрский хребет или на Каменный столб"
+                      data-valley="1371 1226" data-resort="2380 2097" data-plateau="3806 3732" data-garden="1398 10245">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>ВСКД «Вероника»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="ВСКД «Тундра»"
+                      data-description="Район Люмиплана. Вид в сторону Обера (главный Кавказский хребет) или на Юг (Гагрский хребет)"
+                      data-valley="1426 1255" data-resort="2490 2155" data-plateau="4095 3884" data-garden="2265 10700">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>ВСКД «Тундра»</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пересадка «АВ» Олимпия Заповедный лес"
+                      data-description="Столб возле входа в «Берлогу». Вид на горную олимпийскую деревню и долину"
+                      data-plateau="4208 651" data-garden="2605 1001">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Пересадка «АВ» Олимпия Заповедный лес</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пересадка «АВ» Олимпия Заповедный лес"
+                      data-description="Торец здания приюта со стороны трассы «Плато» (между «Атмосферой» и учебным склоном). Вид на главный Кавказский хребет"
+                      data-plateau="4261 711" data-garden="2764 1181">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Пересадка «АВ» Олимпия Заповедный лес</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Подсадка 1600"
+                      data-description="Навигационный столб. Вид на Мужской олимпийский спуск"
+                      data-plateau="3867 2205" data-garden="1582 5664">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Подсадка 1600</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Подсадка 1600"
+                      data-description="Веранда «Пастории» с правой стороны от входа. Вид в сторону Русского прыжка или в районе ВСКД «Стрела» на навигационном столбе, вид в сторону КД «Квартет»"
+                      data-plateau="3825 2165" data-garden="1454 5545">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Подсадка 1600</span>
+              </button>
+              <button type="button" class="pin pin-left" data-mirror hidden data-pin="Пик"
+                      data-description="В районе Люмиплана. Вид на Гагрский хребет"
+                      data-garden="1002 8968">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Пик</span>
+              </button>
+              <button type="button" class="pin" data-mirror hidden data-pin="Пик"
+                      data-description="Веранда ресторана «Высота». Вид на Каменный столб"
+                      data-garden="1036 8953">
+                <span class="pin-symbol mirror-marker"></span>
+                <span>Пик</span>
+              </button>
+            </div>
+          </div>
+          <div class="map-legend" aria-label="Обозначения">
+            <button type="button" class="legend-toggle" aria-expanded="false" aria-controls="legend-items">
+              <span class="legend-row"><span class="legend-content"><b class="cluster" aria-hidden="true">8</b> Все отметки</span></span>
+              <span class="legend-arrow" aria-hidden="true">
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
+                  <path d="M1 1L8 8L15 1" stroke="currentColor" stroke-width="2.5"/>
+                </svg>
+              </span>
+            </button>
+            <div id="legend-items" hidden>
+              <button type="button" class="legend-row" data-category="all" hidden>
+                <span class="legend-content"><b class="cluster" aria-hidden="true">8</b> Все отметки</span>
+              </button>
+              <button type="button" class="legend-row" data-category="integration">
+                <span class="legend-content">
+                  <span class="legend-marker"><img class="integration-marker-art" src="assets/map-popup-marker.svg" alt=""></span>
+                  <span>Интеграции <span class="bank-name">T-Bank Premium</span></span>
+                </span>
+              </button>
+              <button type="button" class="legend-row" data-category="sunset">
+                <span class="legend-content">
+                  <span class="legend-marker"><img class="sunset-marker-art" src="assets/sunset-map-marker.svg" alt=""></span>
+                  Закаты
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="map-controls">
+            <button type="button" data-zoom="1" aria-label="Приблизить"></button>
+            <button type="button" data-zoom="-1" aria-label="Отдалить" disabled></button>
+            <span class="map-scale" aria-live="polite">1 км</span>
+          </div>
+          <div class="map-popup" hidden>
+            <div class="map-popup-title">
+              <span class="map-popup-marker" aria-hidden="true"></span>
+              <strong></strong>
+            </div>
+            <p class="map-popup-meta" hidden></p>
+            <button class="map-popup-more" type="button" aria-label="Подробнее о локации">
+              <picture>
+                <source media="(max-width: 599px)" srcset="assets/map-more-phone.svg">
+                <source media="(max-width: 1199px)" srcset="assets/map-more-tablet.svg">
+                <img src="assets/map-more-desktop.svg" alt="">
+              </picture>
+            </button>
+          </div>
+        </div>
+      </div>
+      <p class="map-caption inset">Приближайте карту, перемещайтесь по ней и нажимайте на отметки, чтобы узнать больше о каждой локации.</p>
+      <dialog class="location-dialog" aria-labelledby="location-title">
+        <div class="location-dialog-header">
+          <h3 id="location-title" tabindex="-1" autofocus></h3>
+          <form method="dialog">
+            <button type="submit" aria-label="Закрыть сведения о локации">
+              <picture>
+                <source media="(max-width: 599px)" srcset="assets/map-close-phone.svg">
+                <source media="(max-width: 1199px)" srcset="assets/map-close-tablet.svg">
+                <img src="assets/map-close-desktop.svg" alt="">
+              </picture>
+            </button>
+          </form>
+        </div>
+        <div class="location-dialog-content"></div>
+        <a class="pill dark" target="_blank" rel="noopener">Открыть на карте</a>
+      </dialog>
+    </section>
+    <section class="events inset" id="events">
+      <div class="events-intro">
+        <h2><span class="events-desktop">Самые яркие <br></span>события этой зимы</h2>
+        <p class="events-desktop">Наполните дни в горах еще большим количеством впечатлений. Узнайте, какие события были подготовлены для вас в партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span>. Нажмите на событие, чтобы узнать больше</p>
+        <p class="events-compact">Поводы выйти за пределы трассы. <br>Нажмите на событие, чтобы посмотреть детали.</p>
+        <small>Программа и время могут меняться. <br>Следите за обновлениями на сайте.</small>
+      </div>
+      <div class="event-program">
+        <div class="event-tabs" aria-label="Тип событий">
+          <button type="button" aria-pressed="true" data-filter="regular">Постоянные события</button>
+          <button type="button" aria-pressed="false" data-filter="upcoming">Временные события</button>
+        </div>
+        <div class="event-list">
+          <details class="event" data-event="quest" data-kind="regular" name="winter-events" open>
+            <summary>
+              <span class="event-number">01</span>
+              <span>Бренд-зона Т-Банк Роза Квест</span>
+              <span class="event-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="event-panel">
+              <div class="event-detail">
+                <p class="event-meta">26 декабря 2026 — 10 марта 2027. <span>У&nbsp;подъема на&nbsp;веранду ресторана «Груша»</span></p>
+                <div class="event-description">
+                  <p>Помимо участия в&nbsp;сезонном квесте, здесь можно открыть для&nbsp;себя возможности <span class="bank-name">T-Bank Premium</span>, оформить банковские продукты, <br class="event-tablet">выбрать фирменные товары <span class="bank-name">Т-Банк Шопа</span> и&nbsp;приобрести услуги курорта через&nbsp;консьерж&#8209;сервис.</p>
+                </div>
+                <a class="pill dark" href="https://yandex.ru/maps?whatshere%5Bzoom%5D=19&amp;whatshere%5Bpoint%5D=40.319823,43.660254&amp;si=5ymv08xemc68c9jep9nkfa6k64" target="_blank" rel="noopener">Открыть на карте</a>
+              </div>
+            </div>
+          </details>
+          <details class="event" data-event="sun" data-kind="regular" name="winter-events">
+            <summary>
+              <span class="event-number">02</span>
+              <span>Инсталляция «Закатное солнце»</span>
+              <span class="event-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="event-panel">
+              <div class="event-detail">
+                <p class="event-meta">15 декабря 2026 — 10 марта 2027. <br class="event-phone">Сад Rosa Springs</p>
+                <div class="event-description">
+                  <p>В&nbsp;партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span> создана инсталляция, воплощающая тепло закатного солнца. Здесь приятно собираться с&nbsp;близкими, отдыхать между спусками и&nbsp;любоваться горными пейзажами.</p>
+                  <template>
+                    <p><span class="bank-name">T-Bank Premium</span> воплотил тепло закатного солнца в&nbsp;инсталляции, вокруг которой приятно собираться, <br class="event-wide">отдыхать между&nbsp;спусками и&nbsp;любоваться горными пейзажами.</p>
+                  </template>
+                </div>
+                <a class="pill dark" href="https://yandex.ru/maps/-/CXwC60zZ" target="_blank" rel="noopener">Открыть на карте</a>
+              </div>
+            </div>
+          </details>
+          <details class="event" data-event="horizons" data-kind="regular" name="winter-events">
+            <summary>
+              <span class="event-number">03</span>
+              <span>Инсталляция «Горизонты»</span>
+              <span class="event-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="event-panel">
+              <div class="event-detail">
+                <p class="event-meta">15 декабря 2026 — 10 марта 2027. <br class="event-phone"><span>Смотровая площадка у&nbsp;ресторана «Берлога»</span></p>
+                <div class="event-description">
+                  <p>Посмотрите на&nbsp;горы в&nbsp;новых оттенках. Здесь можно увидеть, как меняются краски закатного неба, <br class="event-wide">насладиться красотой золотого часа <br class="dialog-wide">и&nbsp;сохранить ее&nbsp;в&nbsp;фотографиях.</p>
+                </div>
+                <a class="pill dark" href="https://yandex.ru/maps/-/CXwCj861" target="_blank" rel="noopener">Открыть на карте</a>
+              </div>
+            </div>
+          </details>
+          <div class="event-extra" id="extra-events">
+            <div>
+              <details class="event" data-event="grusha" data-kind="regular" name="winter-events">
+                <summary>
+                  <span class="event-number">04</span>
+                  <span>Веранда ресторана «Груша»</span>
+                  <span class="event-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="event-panel">
+                  <div class="event-detail">
+                    <p class="event-meta">15 декабря 2026 — 10 марта 2027. <br class="event-phone">Ресторан «Груша»</p>
+                    <div class="event-description">
+                      <p>Устраивайтесь поудобнее в&nbsp;лаундже на&nbsp;веранде «Груша». Здесь можно отдохнуть между&nbsp;спусками, <br class="event-wide">послушать диджей-сеты и&nbsp;насладиться атмосферой гор.</p>
+                      <template>
+                        <p>Устраивайтесь поудобнее в&nbsp;лаундже на&nbsp;веранде «Груши». Здесь можно отдохнуть между&nbsp;спусками, <br class="event-wide">послушать диджей-сеты и&nbsp;насладиться атмосферой гор.</p>
+                      </template>
+                    </div>
+                    <a class="pill dark" href="https://yandex.ru/maps/-/CXwCnFK4" target="_blank" rel="noopener">Открыть на карте</a>
+                  </div>
+                </div>
+              </details>
+              <details class="event" data-event="velvet" data-kind="regular" name="winter-events">
+                <summary>
+                  <span class="event-number">05</span>
+                  <span>Веранда ресторана «Вельвет»</span>
+                  <span class="event-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="event-panel">
+                  <div class="event-detail">
+                    <p class="event-meta">15 декабря 2026 — 12 марта 2027. <br class="event-phone dialog-phone">Ресторан «Вельвет»</p>
+                    <div class="event-description">
+                      <p>Загляните на&nbsp;веранду «Вельвета», где при&nbsp;партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span> был создан лаундж для&nbsp;отдыха и&nbsp;любования горными пейзажами.</p>
+                      <template>
+                        <p>Загляните на&nbsp;веранду «Вельвета», чтобы расслабиться <br class="dialog-wide">в&nbsp;лаундже <span class="bank-name">T-Bank Premium</span> и&nbsp;насладиться горными пейзажами.</p>
+                      </template>
+                    </div>
+                    <a class="pill dark" href="https://yandex.ru/maps/-/CXwCnOOK" target="_blank" rel="noopener">Открыть на карте</a>
+                  </div>
+                </div>
+              </details>
+              <details class="event" data-event="pinsky" data-kind="regular" name="winter-events">
+                <summary>
+                  <span class="event-number">06</span>
+                  <span><span class="bank-name">T-Bank Premium</span> × Pinsky</span>
+                  <span class="event-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="event-panel">
+                  <div class="event-detail">
+                    <p class="event-meta">28 декабря 2026 — 12 марта 2027. <br class="event-phone">Отель&nbsp;Pinsky</p>
+                    <div class="event-description">
+                      <p>Исследуя окрестности курорта, загляните в&nbsp;отель&nbsp;Pinsky. Откройте для&nbsp;себя необычные сочетания вкусов в&nbsp;специальном меню ресторана&nbsp;Loona, а&nbsp;в&nbsp;баре на&nbsp;пятом этаже насладитесь авторским коктейлем, созданным командой Pinsky в&nbsp;партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span>.</p>
+                      <template>
+                        <p>Исследуя окрестности курорта, загляните в&nbsp;отель&nbsp;Pinsky. Откройте для&nbsp;себя необычные сочетания вкусов в&nbsp;специальном меню ресторана&nbsp;Loona, а&nbsp;в&nbsp;баре на&nbsp;пятом этаже насладитесь авторским коктейлем от&nbsp;<span class="bank-name">T-Bank Premium</span> <br class="dialog-wide">и&nbsp;команды&nbsp;Pinsky.</p>
+                        <p>Не&nbsp;забудьте сделать несколько кадров на&nbsp;фоне инсталляции у&nbsp;входа, чтобы увезти с&nbsp;собой еще одно красивое воспоминание.</p>
+                        <p>В&nbsp;течение сезона гости отеля также смогут насладиться неспешным отдыхом у&nbsp;бассейна, оформленного в&nbsp;партнерстве с&nbsp;<span class="bank-name">T-Bank Premium</span>.</p>
+                      </template>
+                    </div>
+                    <a class="pill dark" href="https://yandex.ru/maps/-/CXwCnT~J" target="_blank" rel="noopener">Открыть на карте</a>
+                  </div>
+                </div>
+              </details>
+              <details class="event" data-event="mirrors" data-kind="regular" name="winter-events">
+                <summary>
+                  <span class="event-number">07</span>
+                  <span>Селфи-зеркала на трассах</span>
+                  <span class="event-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="event-panel">
+                  <div class="event-detail">
+                    <p class="event-meta">15 декабря 2026 — 10 марта 2027. <br class="event-phone dialog-phone">Трассы курорта Роза Хутор</p>
+                    <div class="event-description">
+                      <p>Зафиксируйте момент на&nbsp;высоте с&nbsp;помощью селфи-зеркал на&nbsp;трассах. Найдите лучший ракурс, в&nbsp;котором вы и&nbsp;зимний пейзаж окажетесь в&nbsp;одном кадре.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <details class="event" data-event="bar" data-kind="upcoming" name="winter-events" hidden>
+            <summary>
+              <span class="event-number">01</span>
+              <span>Вездебар</span>
+              <span class="soon">Скоро</span>
+              <span class="event-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="event-panel">
+              <div class="event-detail">
+                <div class="event-description">
+                  <p>Этой зимой на&nbsp;курорте появится мобильный бар на&nbsp;снегоходе, где клиенты <span class="bank-name">T-Bank Premium</span> смогут согреться за&nbsp;чашкой горячего напитка и&nbsp;отдохнуть между&nbsp;спусками.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="event" data-event="mandarins" data-kind="upcoming" name="winter-events" hidden>
+            <summary>
+              <span class="event-number">02</span>
+              <span>Вкус приближающегося праздника</span>
+              <span class="event-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="event-panel">
+              <div class="event-detail">
+                <p class="event-meta">30&nbsp;декабря, 09:00–16:00. Сад&nbsp;Rosa&nbsp;Springs</p>
+                <div class="event-description">
+                  <p>Встречаем последние дни уходящего года с&nbsp;ароматом мандаринов. Ждем всех гостей курорта у&nbsp;инсталляции «Закатное&nbsp;солнце».</p>
+                </div>
+                <a class="pill dark" href="https://yandex.ru/maps/-/CXwC60zZ" target="_blank" rel="noopener">Открыть на карте</a>
+              </div>
+            </div>
+          </details>
+        </div>
+        <button class="event-expand" aria-controls="extra-events" type="button" aria-expanded="true">
+          <img src="assets/events-chevron.svg" alt="">
+          <span>Свернуть</span>
+        </button>
+      </div>
+    </section>
+    <section class="premium" id="premium">
+      <div class="premium-heading inset">
+        <h2><span class="bank-name">T-Bank Premium</span> — сервис <br>для премиальных клиентов</h2>
+        <p>Страховка в&nbsp;поездках, бизнес-залы и&nbsp;рестораны <br class="phone-break">в&nbsp;аэропортах, кэшбэк до&nbsp;60&nbsp;000&nbsp;₽ и&nbsp;другие привилегии</p>
+      </div>
+      <div class="benefits wide">
+        <article class="benefit lifestyle">
+          <div>
+            <h3>Лайфстайл — <br class="benefit-break">ежедневные привилегии</h3>
+            <p>Повышенный кэшбэк, телемедицина и&nbsp;консьерж&#8209;сервис</p>
+          </div>
+          <div class="benefit-photo"><img src="assets/premium-lifestyle.webp" alt="" loading="lazy"></div>
+        </article>
+        <article class="benefit travel">
+          <div>
+            <h3>Путешествия без забот</h3>
+            <p>Доступ в&nbsp;бизнес-залы, <br class="tablet-break">компенсация ресторанов <br class="compact-break">в&nbsp;аэропортах и&nbsp;страховка в&nbsp;поездках</p>
+          </div>
+        </article>
+        <article class="benefit finance">
+          <div>
+            <h3>Финансы и&nbsp;инвестиции</h3>
+            <p>Комиссия за&nbsp;сделки от&nbsp;0,04%, <br class="phone-break">персональная аналитика, <br class="phone-break">повышенная ставка <br class="finance-break">по&nbsp;накопительному счёту</p>
+          </div>
+        </article>
+        <article class="benefit business">
+          <div>
+            <h3>Развитие бизнеса</h3>
+            <p>Свободный вывод прибыли, онлайн-бухгалтерия и&nbsp;кредиты на&nbsp;своё дело</p>
+          </div>
+          <div class="benefit-photo"><img src="assets/premium-business.webp" alt="" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <a href="#top" class="footer-brand"><img src="assets/832bc.svg" alt="T-Bank Premium"></a>
+    <nav class="nav-links" aria-label="Меню в подвале">
+      <a href="#about">О событии</a>
+      <a href="#map">Карта</a>
+      <a href="#events">События</a>
+      <a href="#premium">О сервисе</a>
+    </nav>
+    <a class="back-top" href="#top" aria-label="Вернуться наверх"><img src="assets/529ff.svg" alt=""></a>
+  </footer>
+</body>
+</html>

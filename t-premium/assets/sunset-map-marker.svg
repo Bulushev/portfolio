@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="38" height="38" viewBox="12 8 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#156;&#208;&#176;&#209;&#128;&#208;&#186;&#208;&#181;&#209;&#128;">
+<g clip-path="url(#clip0_0_163)">
+<rect x="15" y="11" width="32" height="32" rx="16" fill="url(#paint0_linear_0_163)"/>
+<circle id="Ellipse 1" cx="31" cy="27" r="5" fill="#FFDD2D"/>
+<path id="&#208;&#151;&#208;&#176;&#208;&#186;&#208;&#176;&#209;&#130;" d="M7 51C7 37.6286 17.6286 27 31 27C44.3714 27 55 37.6286 55 51H7Z" fill="#330F00"/>
+</g>
+<rect x="13.5" y="9.5" width="35" height="35" rx="17.5" stroke="#FFFAF5" stroke-width="3"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_163" x1="31" y1="11" x2="31" y2="43" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFDD2D"/>
+<stop offset="1" stop-color="#FF8A3D"/>
+</linearGradient>
+<clipPath id="clip0_0_163">
+<rect x="15" y="11" width="32" height="32" rx="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
