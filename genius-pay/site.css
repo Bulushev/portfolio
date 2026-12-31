@@ -1,0 +1,65 @@
+@font-face {
+  font-family: Rubik;
+  src: url(fonts/rubik.woff2) format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url(fonts/inter.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Roboto;
+  src: url(fonts/roboto.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+html { scroll-behavior: smooth; background: #f9fcfd; color: #353848 }
+body { font-family: Rubik, sans-serif; margin: 0 }
+main { position: relative; overflow: clip; width: 100% }
+.layout {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform-origin: top center;
+  transform: translateX(-50%) scale(var(--scale, 1));
+  overflow: clip;
+}
+.desktop { width: 1920px; height: 12582px }
+.mobile { width: 390px; height: 12370px; display: none }
+@media (max-width: 899px) {
+  .desktop { display: none }
+  .mobile { display: block }
+}
+.action { transition: background-color .18s, filter .18s; cursor: pointer }
+.nav-action { z-index: 3 }
+.action:not(:disabled):hover { background-color: #94d0dc }
+.action:active { filter: brightness(.95) }
+footer a:hover { color: #353848 }
+[id$="-accounts"] { scroll-margin-top: 6vh }
+.masthead { z-index: 5; overflow: visible }
+.menu { position: absolute; width: 44px; height: 44px; right: 8px; top: 15px; cursor: pointer }
+.menu span, .menu::after, .menu::before {
+  content: ""; display: block; width: 22px; background: #353848;
+  height: 2px; margin: 4px auto; border-radius: 2px; transition: transform .2s;
+}
+.menu[aria-expanded=true] span { transform: scaleX(0) }
+.menu[aria-expanded=true]::before { transform: translateY(6px) rotate(45deg) }
+.menu[aria-expanded=true]::after { transform: translateY(-6px) rotate(-45deg) }
+nav { position: absolute; top: 100%; background: white; width: 100%; padding: 6px 20px 20px; box-shadow: 0 15px 20px #3538480d }
+nav a { display: block; padding: 10px 0 }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  * { transition: none !important }
+}
+.bank-card { position: absolute; max-width: none; pointer-events: none }
+:is(.nav-action, .action):disabled { cursor: default }
+
+[data-node-id="13:3023"] { left: 20px }
+[data-node-id="262:3723"] { pointer-events: none }
+[data-node-id="262:3724"], [data-node-id="266:5330"], [data-node-id="12:627"] { cursor: pointer }
+[data-node-id="12:627"] > div { user-select: none }
+[data-node-id="262:3760"], [data-node-id="13:2353"], [data-node-id="13:3631"] { cursor: pointer }
+[data-node-id="12:2039"], [data-node-id="13:3637"] { pointer-events: none }
